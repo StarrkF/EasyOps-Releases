@@ -2,6 +2,8 @@
 
 [English](#english) | [Türkçe](#türkçe)
 
+![Personal Server Manager — Dark & Light Theme](./screenshots/01-dashboard-themes.png)
+
 ---
 
 ## English
@@ -26,6 +28,27 @@ Visit the [Releases](https://github.com/StarrkF/PersonalServerManager-Releases/r
 - **Nginx & Docker Management:** Site configuration editing, config test/reload, and container/compose management
 - **Database Manager:** PostgreSQL & MySQL querying, table browsing, export, and backup/restore over SSH tunnels
 - **File Manager & Log Center:** Remote file editing, search, live log streaming, and server ops utilities
+- **Theme & UI Customization:** Dark, Light, and System themes, accent color presets, and adjustable font/density controls
+
+### Screenshots
+
+#### Live Dashboard (Dark & Light Themes)
+![Dashboard — Dark & Light Themes](./screenshots/01-dashboard-themes.png)
+
+#### Multi-Server Overview
+![Multi-Server Overview](./screenshots/02-overview.png)
+
+#### Docker Manager
+![Docker Manager](./screenshots/03-docker.png)
+
+#### Interactive SSH Terminal
+![Interactive SSH Terminal](./screenshots/04-terminal.png)
+
+#### Remote File Manager
+![Remote File Manager](./screenshots/05-file-manager.png)
+
+#### Theme & Appearance Settings
+![Theme & Appearance Settings](./screenshots/06-appearance.png)
 
 ### Installation Notes (Unsigned Builds)
 
@@ -68,6 +91,27 @@ Tüm sürümleri ve sürüm notlarını görmek için [Releases](https://github.
 - **Nginx & Docker Yönetimi:** Site konfigürasyonu düzenleme, test/reload, container ve compose yönetimi
 - **Veritabanı Yönetimi:** SSH tüneli üzerinden PostgreSQL ve MySQL sorgulama, dışa aktarma, yedekleme
 - **Dosya Yöneticisi & Log Merkezi:** Uzak dosya düzenleme, arama, canlı log akışı ve operasyon araçları
+- **Tema & Arayüz Özelleştirme:** Koyu, Aydınlık ve Sistem temaları, vurgu rengi seçenekleri ve yazı boyutu/yoğunluk ayarları
+
+### Ekran Görüntüleri
+
+#### Canlı Dashboard (Koyu & Aydınlık Tema)
+![Dashboard — Koyu & Aydınlık Tema](./screenshots/01-dashboard-themes.png)
+
+#### Çoklu Sunucu Genel Bakış (Multi-Server Overview)
+![Multi-Server Overview](./screenshots/02-overview.png)
+
+#### Docker Yöneticisi
+![Docker Manager](./screenshots/03-docker.png)
+
+#### İnteraktif SSH Terminali
+![SSH Terminal](./screenshots/04-terminal.png)
+
+#### Uzak Dosya Yöneticisi (File Manager)
+![File Manager](./screenshots/05-file-manager.png)
+
+#### Tema & Görünüm Ayarları
+![Tema & Görünüm Ayarları](./screenshots/06-appearance.png)
 
 ### Kurulum Notları (İmzasız Sürümler İçin)
 
