@@ -1,131 +1,119 @@
-# Personal Server Manager
+# EasyOps
 
 [English](#english) | [Türkçe](#türkçe)
 
-![Personal Server Manager — Dark & Light Theme](./screenshots/01-dashboard-themes.png)
+![EasyOps — Modern Server & Infrastructure Management](./screenshots/01-hero-banner.jpg)
 
 ---
 
 ## English
 
-**Personal Server Manager** is a cross-platform desktop application (Windows & macOS) for managing your Linux servers (VPS / dedicated) from a single, unified workspace.
+**EasyOps** is a cross-platform desktop application (Windows & macOS) for managing Linux VPS and dedicated servers from a single, secure workspace—no browser tabs or manual CLI juggling required.
 
 > This repository distributes compiled official release binaries (**Releases**) only.
 
 ### Download (Latest Release)
 
-| Platform | Architecture | Download Link |
+| Platform | Architecture | Download |
 |---|---|---|
-| **Windows** | x64 (`exe` installer) | [Personal-Server-Manager-Setup-win-x64.exe](https://github.com/StarrkF/PersonalServerManager-Releases/releases/latest/download/Personal-Server-Manager-Setup-win-x64.exe) |
-| **macOS** | Apple Silicon (`arm64` `dmg`) | [Personal-Server-Manager-mac-arm64.dmg](https://github.com/StarrkF/PersonalServerManager-Releases/releases/latest/download/Personal-Server-Manager-mac-arm64.dmg) |
+| **Windows** | x64 (`exe` installer) | [EasyOps-Setup-win-x64.exe](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-Setup-win-x64.exe) |
+| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps-mac-arm64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-mac-arm64.dmg) |
 
-Visit the [Releases](https://github.com/StarrkF/PersonalServerManager-Releases/releases) page to see all versions and release notes.
+See all versions and release notes on the [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) page.
 
 ### Key Features
 
-- **SSH Connection Manager:** Multi-server profiles, TOFU (Trust On First Use) host key verification, and OS-native credential storage
-- **Live Server Monitoring & Terminal:** Real-time CPU/RAM/disk telemetry and built-in interactive SSH terminal
-- **Nginx & Docker Management:** Site configuration editing, config test/reload, and container/compose management
-- **Database Manager:** PostgreSQL & MySQL querying, table browsing, export, and backup/restore over SSH tunnels
-- **File Manager & Log Center:** Remote file editing, search, live log streaming, and server ops utilities
-- **Theme & UI Customization:** Dark, Light, and System themes, accent color presets, and adjustable font/density controls
+- **SSH Connection Manager:** Multi-server profiles with private key, password, or SSH Agent auth and instant server switching.
+- **Dashboard & Resource Monitor:** Live CPU, RAM, Disk, and Network area/donut charts, per-app process breakdown, and `TERM`/`KILL` actions.
+- **Interactive SSH Terminal:** Multi-tab real PTY shell powered by `xterm.js` with copy/paste and `sudo` support.
+- **Docker & Nginx Managers:** Manage containers, images, volumes, Compose projects, and Nginx configs with `nginx -t` validation and safe reload.
+- **Database Manager:** PostgreSQL & MySQL browser, read-only-first SQL editor, CSV/Excel export, and backup/restore over SSH tunnels.
+- **File Manager & Log Center:** SFTP explorer, inline code editor with automatic `.bak` backups, archive/binary downloads, and live log streaming.
+- **Ops Tools:** Git deployments, file backups, SSL expiry & cron management, disk analyzer, open ports, and audit history.
+- **Polished UX:** Dark/Light/System themes, accent colors, font scaling, bilingual UI (**TR / EN**), `Ctrl/⌘ + K` command palette, and built-in **User Guide (`F1`)**.
+
+### Security Highlights
+
+- **OS-Native Credential Storage:** Passwords and private keys live in Windows Credential Manager / macOS Keychain—never plain text on disk.
+- **TOFU Host Key Verification:** Verifies SSH fingerprints and blocks unexpected changes (MITM protection).
+- **Sandboxed Desktop Architecture:** Strict Electron isolation (`contextIsolation`, `sandbox`) with an authenticated loopback-only WebSocket bridge.
+- **Least-Privilege Operations:** SSH-tunneled database access (no public DB ports) and scoped `psm-helper` sudo support.
 
 ### Screenshots
 
-#### Live Dashboard (Dark & Light Themes)
-![Dashboard — Dark & Light Themes](./screenshots/01-dashboard-themes.png)
+#### Live Dashboard
+![EasyOps Dashboard](./screenshots/02-dashboard.png)
 
-#### Multi-Server Overview
-![Multi-Server Overview](./screenshots/02-overview.png)
+#### CPU & RAM Resource Monitor
+![EasyOps Resource Monitor](./screenshots/03-resource-monitor.png)
 
-#### Docker Manager
-![Docker Manager](./screenshots/03-docker.png)
+#### Remote File Manager & Code Editor
+![EasyOps File Manager](./screenshots/04-file-manager.png)
 
 #### Interactive SSH Terminal
-![Interactive SSH Terminal](./screenshots/04-terminal.png)
+![EasyOps SSH Terminal](./screenshots/05-terminal.png)
 
-#### Remote File Manager
-![Remote File Manager](./screenshots/05-file-manager.png)
+### Installation & Upgrade Notes (Unsigned Builds)
 
-#### Theme & Appearance Settings
-![Theme & Appearance Settings](./screenshots/06-appearance.png)
-
-### Installation Notes (Unsigned Builds)
-
-Because the installers are not yet signed with a paid Code Signing certificate, your operating system may display a security prompt on first launch:
-
-#### Windows
-1. Run `Personal-Server-Manager-Setup-win-x64.exe`.
-2. If Windows SmartScreen displays *"Windows protected your PC"*, click **More info**.
-3. Click **Run anyway** to proceed with installation.
-
-#### macOS (Apple Silicon)
-1. Open `Personal-Server-Manager-mac-arm64.dmg` and drag **Personal Server Manager** into your **Applications** folder.
-2. If macOS warns that the app *"is damaged"* or *"cannot be verified"* on first launch, open Terminal and run:
-   ```bash
-   xattr -cr "/Applications/Personal Server Manager.app"
-   ```
-3. You can then launch the app normally.
+- **Windows:** Run `EasyOps-Setup-win-x64.exe`. If SmartScreen appears, click **More info → Run anyway**. When upgrading, the installer asks if you want to remove any previous version first (your server profiles and keyring credentials are preserved).
+- **macOS (Apple Silicon):** Open `EasyOps-mac-arm64.dmg` and drag **EasyOps** to **Applications** (choose **Replace** when upgrading). If macOS warns on first launch, run:
+  ```bash
+  xattr -cr "/Applications/EasyOps.app"
+  ```
 
 ---
 
 ## Türkçe
 
-**Personal Server Manager**, Linux sunucularınızı (VPS / dedicated) tek bir masaüstü uygulamasından yönetmenizi sağlayan çapraz platform (Windows & macOS) masaüstü uygulamasıdır.
+**EasyOps**, Linux VPS ve dedicated sunucularınızı tek bir güvenli masaüstü uygulamasından (Windows & macOS) yönetmenizi sağlar; tarayıcı sekmeleri veya sürekli terminal penceresi açma ihtiyacını ortadan kaldırır.
 
 > Bu depo yalnızca uygulamanın derlenmiş son sürümlerini (**Releases**) dağıtmak için kullanılır.
 
 ### İndir (Son Sürüm)
 
-| Platform | Mimari | İndirme Linki |
+| Platform | Mimari | İndirme |
 |---|---|---|
-| **Windows** | x64 (`exe` kurulum) | [Personal-Server-Manager-Setup-win-x64.exe](https://github.com/StarrkF/PersonalServerManager-Releases/releases/latest/download/Personal-Server-Manager-Setup-win-x64.exe) |
-| **macOS** | Apple Silicon (`arm64` `dmg`) | [Personal-Server-Manager-mac-arm64.dmg](https://github.com/StarrkF/PersonalServerManager-Releases/releases/latest/download/Personal-Server-Manager-mac-arm64.dmg) |
+| **Windows** | x64 (`exe` kurulum) | [EasyOps-Setup-win-x64.exe](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-Setup-win-x64.exe) |
+| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps-mac-arm64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-mac-arm64.dmg) |
 
-Tüm sürümleri ve sürüm notlarını görmek için [Releases](https://github.com/StarrkF/PersonalServerManager-Releases/releases) sayfasını ziyaret edin.
+Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) sayfasını ziyaret edin.
 
 ### Öne Çıkan Özellikler
 
-- **SSH Bağlantı Yöneticisi:** Çoklu sunucu yönetimi, TOFU (Trust On First Use) host key doğrulama, işletim sistemi kasasında güvenli kimlik bilgisi saklama
-- **Canlı Sunucu İzleme & Terminal:** Anlık CPU/RAM/disk metrikleri ve dahili interaktif SSH terminali
-- **Nginx & Docker Yönetimi:** Site konfigürasyonu düzenleme, test/reload, container ve compose yönetimi
-- **Veritabanı Yönetimi:** SSH tüneli üzerinden PostgreSQL ve MySQL sorgulama, dışa aktarma, yedekleme
-- **Dosya Yöneticisi & Log Merkezi:** Uzak dosya düzenleme, arama, canlı log akışı ve operasyon araçları
-- **Tema & Arayüz Özelleştirme:** Koyu, Aydınlık ve Sistem temaları, vurgu rengi seçenekleri ve yazı boyutu/yoğunluk ayarları
+- **SSH Bağlantı Yöneticisi:** Private key, parola veya SSH Agent desteğiyle çoklu sunucu profili ve anlık geçiş.
+- **Dashboard & Kaynak İzleyici:** Canlı CPU, RAM, Disk ve Ağ grafikleri, uygulama bazlı tüketim analizi ve `TERM`/`KILL` yönetimi.
+- **İnteraktif SSH Terminali:** `xterm.js` tabanlı çok sekmeli gerçek PTY shell, kopyala/yapıştır ve `sudo` desteği.
+- **Docker & Nginx Yönetimi:** Container, image, volume, Compose projeleri ve `nginx -t` doğrulamalı güvenli Nginx düzenleme/reload.
+- **Veritabanı Yöneticisi:** SSH tüneli üzerinden PostgreSQL ve MySQL gezgini, salt okunur korumalı SQL editörü, CSV/Excel dışa aktarma ve yedekleme.
+- **Dosya Yöneticisi & Log Merkezi:** SFTP gezgini, otomatik `.bak` yedekli kod editörü, arşiv/ikili dosya indirme ve canlı log takibi.
+- **Ops Araçları:** Git deployment, dosya yedekleme, SSL bitiş tarihi ve cron yönetimi, disk analizi, açık portlar ve işlem (audit) geçmişi.
+- **Modern Arayüz:** Koyu/Aydınlık/Sistem temaları, vurgu rengi ve yazı boyutu ayarları, **TR / EN** dil desteği, `Ctrl/⌘ + K` komut paleti ve dahili **Kullanım Kılavuzu (`F1`)**.
+
+### Güvenlik Vurguları
+
+- **İşletim Sistemi Kasası:** Şifre ve SSH anahtarları diske düz metin yazılmaz; Windows Credential Manager / macOS Keychain üzerinde saklanır.
+- **TOFU Host Key Doğrulaması:** SSH parmak izlerini kontrol eder ve beklenmedik değişikliklerde bağlantıyı engeller (MITM koruması).
+- **İzole Masaüstü Mimarisi:** `contextIsolation` ve `sandbox` korumalı Electron yapısı ile yalnızca loopback üzerinde kimlik doğrulamalı WebSocket köprüsü.
+- **Minimum Yetki Prensibi:** Veritabanı portlarını internete açmadan SSH tüneli üzerinden bağlantı ve sınırlı yetkili `psm-helper` sudo desteği.
 
 ### Ekran Görüntüleri
 
-#### Canlı Dashboard (Koyu & Aydınlık Tema)
-![Dashboard — Koyu & Aydınlık Tema](./screenshots/01-dashboard-themes.png)
+#### Canlı Dashboard
+![EasyOps Dashboard](./screenshots/02-dashboard.png)
 
-#### Çoklu Sunucu Genel Bakış (Multi-Server Overview)
-![Multi-Server Overview](./screenshots/02-overview.png)
+#### CPU & RAM Kaynak İzleyici
+![EasyOps Kaynak İzleyici](./screenshots/03-resource-monitor.png)
 
-#### Docker Yöneticisi
-![Docker Manager](./screenshots/03-docker.png)
+#### Uzak Dosya Yöneticisi & Kod Editörü
+![EasyOps Dosya Yöneticisi](./screenshots/04-file-manager.png)
 
 #### İnteraktif SSH Terminali
-![SSH Terminal](./screenshots/04-terminal.png)
+![EasyOps SSH Terminali](./screenshots/05-terminal.png)
 
-#### Uzak Dosya Yöneticisi (File Manager)
-![File Manager](./screenshots/05-file-manager.png)
+### Kurulum & Güncelleme Notları (İmzasız Sürümler)
 
-#### Tema & Görünüm Ayarları
-![Tema & Görünüm Ayarları](./screenshots/06-appearance.png)
-
-### Kurulum Notları (İmzasız Sürümler İçin)
-
-Uygulama henüz kod imzalama (Code Signing) sertifikası ile imzalanmadığı için ilk açılışta işletim sistemi güvenlik uyarısı gösterebilir:
-
-#### Windows
-1. `Personal-Server-Manager-Setup-win-x64.exe` dosyasını çalıştırın.
-2. Windows SmartScreen *"Windows kişisel bilgisayarınızı korudu"* uyarısı gösterirse **Ek bilgi (More info)** bağlantısına tıklayın.
-3. **Yine de çalıştır (Run anyway)** butonuna basarak kurulumu tamamlayın.
-
-#### macOS (Apple Silicon)
-1. `Personal-Server-Manager-mac-arm64.dmg` dosyasını açın ve **Personal Server Manager** uygulamasını **Applications** klasörüne sürükleyin.
-2. İlk açılışta *"hasar görmüş / geliştirici doğrulanamıyor"* uyarısı alırsanız Terminal'i açıp şu komutu çalıştırın:
-   ```bash
-   xattr -cr "/Applications/Personal Server Manager.app"
-   ```
-3. Ardından uygulamayı normal şekilde açabilirsiniz.
+- **Windows:** `EasyOps-Setup-win-x64.exe` dosyasını çalıştırın. SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** seçin. Güncelleme sırasında eski sürüm algılanırsa kurulum sihirbazı önce kaldırmayı sorar (sunucu profilleriniz ve kasa kayıtlarınız korunur).
+- **macOS (Apple Silicon):** `EasyOps-mac-arm64.dmg` dosyasını açıp **EasyOps** uygulamasını **Applications** klasörüne sürükleyin (güncellemede **Değiştir** seçin). İlk açılışta uyarı çıkarsa Terminal'de çalıştırın:
+  ```bash
+  xattr -cr "/Applications/EasyOps.app"
+  ```
