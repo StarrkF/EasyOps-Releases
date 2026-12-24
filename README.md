@@ -16,8 +16,8 @@
 
 | Platform | Architecture | Download |
 |---|---|---|
-| **Windows** | x64 (`exe` installer) | [EasyOps-Setup-win-x64.exe](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-Setup-win-x64.exe) |
-| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps-mac-arm64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-mac-arm64.dmg) |
+| **Windows** | x64 (`exe` installer) | [EasyOps_1.1.2_x64-setup.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_x64-setup.exe) |
+| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps_1.1.2_aarch64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_aarch64.dmg) |
 
 See all versions and release notes on the [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) page.
 
@@ -36,8 +36,9 @@ See all versions and release notes on the [Releases](https://github.com/StarrkF/
 
 - **OS-Native Credential Storage:** Passwords and private keys live in Windows Credential Manager / macOS Keychain—never plain text on disk.
 - **TOFU Host Key Verification:** Verifies SSH fingerprints and blocks unexpected changes (MITM protection).
-- **Sandboxed Desktop Architecture:** Strict Electron isolation (`contextIsolation`, `sandbox`) with an authenticated loopback-only WebSocket bridge.
+- **Sandboxed Desktop Architecture:** Built with **Tauri v2 + Rust** (native OS webview, strict CSP, and an authenticated loopback-only WebSocket bridge).
 - **Least-Privilege Operations:** SSH-tunneled database access (no public DB ports) and scoped `psm-helper` sudo support.
+- **Automated Release Verification:** Every release is scanned with Microsoft Defender and ClamAV and published with SHA-256 checksums — see [SECURITY.md](./SECURITY.md) and the [Security Archive](./security/README.md).
 
 ### Screenshots
 
@@ -55,8 +56,8 @@ See all versions and release notes on the [Releases](https://github.com/StarrkF/
 
 ### Installation & Upgrade Notes (Unsigned Builds)
 
-- **Windows:** Run `EasyOps-Setup-win-x64.exe`. If SmartScreen appears, click **More info → Run anyway**. When upgrading, the installer asks if you want to remove any previous version first (your server profiles and keyring credentials are preserved).
-- **macOS (Apple Silicon):** Open `EasyOps-mac-arm64.dmg` and drag **EasyOps** to **Applications** (choose **Replace** when upgrading). If macOS warns on first launch, run:
+- **Windows:** Run `EasyOps_1.1.2_x64-setup.exe`. If SmartScreen appears, click **More info → Run anyway**. When upgrading, the installer asks if you want to remove any previous version first (your server profiles and keyring credentials are preserved).
+- **macOS (Apple Silicon):** Open `EasyOps_1.1.2_aarch64.dmg` and drag **EasyOps** to **Applications** (choose **Replace** when upgrading). If macOS warns on first launch, run:
   ```bash
   xattr -cr "/Applications/EasyOps.app"
   ```
@@ -73,8 +74,8 @@ See all versions and release notes on the [Releases](https://github.com/StarrkF/
 
 | Platform | Mimari | İndirme |
 |---|---|---|
-| **Windows** | x64 (`exe` kurulum) | [EasyOps-Setup-win-x64.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.0/EasyOps_1.1.0_x64-setup.exe) |
-| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps-mac-arm64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-mac-arm64.dmg) |
+| **Windows** | x64 (`exe` kurulum) | [EasyOps_1.1.2_x64-setup.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_x64-setup.exe) |
+| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps_1.1.2_aarch64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_aarch64.dmg) |
 
 Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) sayfasını ziyaret edin.
 
@@ -93,8 +94,9 @@ Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/
 
 - **İşletim Sistemi Kasası:** Şifre ve SSH anahtarları diske düz metin yazılmaz; Windows Credential Manager / macOS Keychain üzerinde saklanır.
 - **TOFU Host Key Doğrulaması:** SSH parmak izlerini kontrol eder ve beklenmedik değişikliklerde bağlantıyı engeller (MITM koruması).
-- **İzole Masaüstü Mimarisi:** `contextIsolation` ve `sandbox` korumalı Electron yapısı ile yalnızca loopback üzerinde kimlik doğrulamalı WebSocket köprüsü.
+- **İzole Masaüstü Mimarisi:** **Tauri v2 + Rust** tabanlı yerel masaüstü mimarisi, sıkı CSP politikası ve yalnızca loopback üzerinde kimlik doğrulamalı WebSocket köprüsü.
 - **Minimum Yetki Prensibi:** Veritabanı portlarını internete açmadan SSH tüneli üzerinden bağlantı ve sınırlı yetkili `psm-helper` sudo desteği.
+- **Otomatik Sürüm Doğrulama:** Her sürüm Microsoft Defender ve ClamAV ile taranır, SHA-256 özetleriyle yayımlanır — bkz. [SECURITY.md](./SECURITY.md) ve [Güvenlik Arşivi](./security/README.md).
 
 ### Ekran Görüntüleri
 
@@ -112,8 +114,8 @@ Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/
 
 ### Kurulum & Güncelleme Notları (İmzasız Sürümler)
 
-- **Windows:** `EasyOps-Setup-win-x64.exe` dosyasını çalıştırın. SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** seçin. Güncelleme sırasında eski sürüm algılanırsa kurulum sihirbazı önce kaldırmayı sorar (sunucu profilleriniz ve kasa kayıtlarınız korunur).
-- **macOS (Apple Silicon):** `EasyOps-mac-arm64.dmg` dosyasını açıp **EasyOps** uygulamasını **Applications** klasörüne sürükleyin (güncellemede **Değiştir** seçin). İlk açılışta uyarı çıkarsa Terminal'de çalıştırın:
+- **Windows:** `EasyOps_1.1.2_x64-setup.exe` dosyasını çalıştırın. SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** seçin. Güncelleme sırasında eski sürüm algılanırsa kurulum sihirbazı önce kaldırmayı sorar (sunucu profilleriniz ve kasa kayıtlarınız korunur).
+- **macOS (Apple Silicon):** `EasyOps_1.1.2_aarch64.dmg` dosyasını açıp **EasyOps** uygulamasını **Applications** klasörüne sürükleyin (güncellemede **Değiştir** seçin). İlk açılışta uyarı çıkarsa Terminal'de çalıştırın:
   ```bash
   xattr -cr "/Applications/EasyOps.app"
   ```

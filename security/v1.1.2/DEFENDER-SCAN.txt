@@ -1,0 +1,7 @@
+# Microsoft Defender Scan Report
+
+- File: EasyOps_1.1.2_x64-setup.exe
+- Scanner: Microsoft Defender Antivirus
+- Scan date (UTC): 2026-12-24 19:54:17
+- Result: PASSED
+- Detections: 0
