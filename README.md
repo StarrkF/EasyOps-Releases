@@ -73,7 +73,7 @@ See all versions and release notes on the [Releases](https://github.com/StarrkF/
 
 | Platform | Mimari | İndirme |
 |---|---|---|
-| **Windows** | x64 (`exe` kurulum) | [EasyOps-Setup-win-x64.exe](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-Setup-win-x64.exe) |
+| **Windows** | x64 (`exe` kurulum) | [EasyOps-Setup-win-x64.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.0/EasyOps_1.1.0_x64-setup.exe) |
 | **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps-mac-arm64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/latest/download/EasyOps-mac-arm64.dmg) |
 
 Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) sayfasını ziyaret edin.
