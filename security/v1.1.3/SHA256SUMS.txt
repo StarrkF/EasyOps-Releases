@@ -1,0 +1,2 @@
+07522f0cc28dc0d9aac4a33bccda4a5caafeb28c8237d853044b21087855c439  ./EasyOps_1.1.3_aarch64.dmg
+7785c71a6c294e2df269eff96b583f3b709dc810d8f8b4e1ee0afd90fba7b260  ./EasyOps_1.1.3_x64-setup.exe

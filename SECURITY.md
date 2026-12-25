@@ -22,33 +22,33 @@ Automated security, malware, and integrity checks performed on every **EasyOps**
 - **Sandboxed Desktop Runtime:** Built on **Tauri v2 + Rust** with strict CSP and an authenticated loopback-only WebSocket bridge.
 - **Least-Privilege Operations:** Database connections run over SSH tunnels without exposing public DB ports, and privileged actions use scoped `psm-helper` sudo commands.
 
-### Latest Release Scan Results (v1.1.2)
+### Latest Release Scan Results (v1.1.3)
 
-- **Release Date (UTC):** 2026-12-24
-- **Detailed Report:** [security/v1.1.2/SECURITY-REPORT.md](./security/v1.1.2/SECURITY-REPORT.md) · [Latest Report](./security/LATEST.md) · [Full Archive](./security/README.md)
+- **Release Date (UTC):** 2026-12-25
+- **Detailed Report:** [security/v1.1.3/SECURITY-REPORT.md](./security/v1.1.3/SECURITY-REPORT.md) · [Latest Report](./security/LATEST.md) · [Full Archive](./security/README.md)
 
 | Platform | File | Microsoft Defender | ClamAV | VirusTotal |
 | :--- | :--- | :--- | :--- | :--- |
-| Windows (x64) | `EasyOps_1.1.2_x64-setup.exe` | PASSED | PASSED | [Check hash](https://www.virustotal.com/gui/file/1c1b194a02747e1520a794752fcad28111fb504262e194a0f62ba793265f5737) |
-| macOS (Apple Silicon) | `EasyOps_1.1.2_aarch64.dmg` | N/A | PASSED | [Check hash](https://www.virustotal.com/gui/file/98b9d72084c3a7fb56497f66774407f360774decb75c703b2f1eef5552d6e55c) |
+| Windows (x64) | `EasyOps_1.1.3_x64-setup.exe` | PASSED | PASSED | [Check hash](https://www.virustotal.com/gui/file/7785c71a6c294e2df269eff96b583f3b709dc810d8f8b4e1ee0afd90fba7b260) |
+| macOS (Apple Silicon) | `EasyOps_1.1.3_aarch64.dmg` | N/A | PASSED | [Check hash](https://www.virustotal.com/gui/file/07522f0cc28dc0d9aac4a33bccda4a5caafeb28c8237d853044b21087855c439) |
 
 #### SHA-256 Checksums
 
 ```text
-98b9d72084c3a7fb56497f66774407f360774decb75c703b2f1eef5552d6e55c  ./EasyOps_1.1.2_aarch64.dmg
-1c1b194a02747e1520a794752fcad28111fb504262e194a0f62ba793265f5737  ./EasyOps_1.1.2_x64-setup.exe
+07522f0cc28dc0d9aac4a33bccda4a5caafeb28c8237d853044b21087855c439  ./EasyOps_1.1.3_aarch64.dmg
+7785c71a6c294e2df269eff96b583f3b709dc810d8f8b4e1ee0afd90fba7b260  ./EasyOps_1.1.3_x64-setup.exe
 ```
 
 #### Verify Your Download
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\EasyOps_1.1.2_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\EasyOps_1.1.3_x64-setup.exe -Algorithm SHA256
 ```
 
 **macOS:**
 ```bash
-shasum -a 256 EasyOps_1.1.2_aarch64.dmg
+shasum -a 256 EasyOps_1.1.3_aarch64.dmg
 ```
 
 ---
@@ -71,31 +71,31 @@ Her **EasyOps** sürümünde otomatik çalıştırılan güvenlik, zararlı yaz�
 - **İzole Masaüstü Çalışma Zamanı:** **Tauri v2 + Rust** altyapısı, sıkı CSP politikası ve yalnızca loopback üzerinde kimlik doğrulamalı WebSocket köprüsü kullanır.
 - **Minimum Yetki Prensibi:** Veritabanı erişimleri port açmadan SSH tüneli üzerinden yapılır; yetkili işlemler sınırlı `psm-helper` sudo kurallarıyla yürütülür.
 
-### Son Sürüm Tarama Sonuçları (v1.1.2)
+### Son Sürüm Tarama Sonuçları (v1.1.3)
 
-- **Sürüm Tarihi (UTC):** 2026-12-24
-- **Detaylı Rapor:** [security/v1.1.2/SECURITY-REPORT.md](./security/v1.1.2/SECURITY-REPORT.md) · [Son Rapor](./security/LATEST.md) · [Tüm Arşiv](./security/README.md)
+- **Sürüm Tarihi (UTC):** 2026-12-25
+- **Detaylı Rapor:** [security/v1.1.3/SECURITY-REPORT.md](./security/v1.1.3/SECURITY-REPORT.md) · [Son Rapor](./security/LATEST.md) · [Tüm Arşiv](./security/README.md)
 
 | Platform | Dosya | Microsoft Defender | ClamAV | VirusTotal |
 | :--- | :--- | :--- | :--- | :--- |
-| Windows (x64) | `EasyOps_1.1.2_x64-setup.exe` | PASSED | PASSED | [Hash kontrol](https://www.virustotal.com/gui/file/1c1b194a02747e1520a794752fcad28111fb504262e194a0f62ba793265f5737) |
-| macOS (Apple Silicon) | `EasyOps_1.1.2_aarch64.dmg` | N/A | PASSED | [Hash kontrol](https://www.virustotal.com/gui/file/98b9d72084c3a7fb56497f66774407f360774decb75c703b2f1eef5552d6e55c) |
+| Windows (x64) | `EasyOps_1.1.3_x64-setup.exe` | PASSED | PASSED | [Hash kontrol](https://www.virustotal.com/gui/file/7785c71a6c294e2df269eff96b583f3b709dc810d8f8b4e1ee0afd90fba7b260) |
+| macOS (Apple Silicon) | `EasyOps_1.1.3_aarch64.dmg` | N/A | PASSED | [Hash kontrol](https://www.virustotal.com/gui/file/07522f0cc28dc0d9aac4a33bccda4a5caafeb28c8237d853044b21087855c439) |
 
 #### SHA-256 Özetleri
 
 ```text
-98b9d72084c3a7fb56497f66774407f360774decb75c703b2f1eef5552d6e55c  ./EasyOps_1.1.2_aarch64.dmg
-1c1b194a02747e1520a794752fcad28111fb504262e194a0f62ba793265f5737  ./EasyOps_1.1.2_x64-setup.exe
+07522f0cc28dc0d9aac4a33bccda4a5caafeb28c8237d853044b21087855c439  ./EasyOps_1.1.3_aarch64.dmg
+7785c71a6c294e2df269eff96b583f3b709dc810d8f8b4e1ee0afd90fba7b260  ./EasyOps_1.1.3_x64-setup.exe
 ```
 
 #### İndirmeyi Doğrulayın
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash .\EasyOps_1.1.2_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\EasyOps_1.1.3_x64-setup.exe -Algorithm SHA256
 ```
 
 **macOS:**
 ```bash
-shasum -a 256 EasyOps_1.1.2_aarch64.dmg
+shasum -a 256 EasyOps_1.1.3_aarch64.dmg
 ```

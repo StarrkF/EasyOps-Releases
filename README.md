@@ -16,8 +16,8 @@
 
 | Platform | Architecture | Download |
 |---|---|---|
-| **Windows** | x64 (`exe` installer) | [EasyOps_1.1.2_x64-setup.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_x64-setup.exe) |
-| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps_1.1.2_aarch64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_aarch64.dmg) |
+| **Windows** | x64 (`exe` installer) | [EasyOps_1.1.3_x64-setup.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.3/EasyOps_1.1.3_x64-setup.exe) |
+| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps_1.1.3_aarch64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.3/EasyOps_1.1.3_aarch64.dmg) |
 
 See all versions and release notes on the [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) page.
 
@@ -56,8 +56,8 @@ See all versions and release notes on the [Releases](https://github.com/StarrkF/
 
 ### Installation & Upgrade Notes (Unsigned Builds)
 
-- **Windows:** Run `EasyOps_1.1.2_x64-setup.exe`. If SmartScreen appears, click **More info → Run anyway**. When upgrading, the installer asks if you want to remove any previous version first (your server profiles and keyring credentials are preserved).
-- **macOS (Apple Silicon):** Open `EasyOps_1.1.2_aarch64.dmg` and drag **EasyOps** to **Applications** (choose **Replace** when upgrading). If macOS warns on first launch, run:
+- **Windows:** Run `EasyOps_1.1.3_x64-setup.exe`. If SmartScreen appears, click **More info → Run anyway**. When upgrading, the installer asks if you want to remove any previous version first (your server profiles and keyring credentials are preserved).
+- **macOS (Apple Silicon):** Open `EasyOps_1.1.3_aarch64.dmg` and drag **EasyOps** to **Applications** (choose **Replace** when upgrading). If macOS warns on first launch, run:
   ```bash
   xattr -cr "/Applications/EasyOps.app"
   ```
@@ -74,8 +74,8 @@ See all versions and release notes on the [Releases](https://github.com/StarrkF/
 
 | Platform | Mimari | İndirme |
 |---|---|---|
-| **Windows** | x64 (`exe` kurulum) | [EasyOps_1.1.2_x64-setup.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_x64-setup.exe) |
-| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps_1.1.2_aarch64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.2/EasyOps_1.1.2_aarch64.dmg) |
+| **Windows** | x64 (`exe` kurulum) | [EasyOps_1.1.3_x64-setup.exe](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.3/EasyOps_1.1.3_x64-setup.exe) |
+| **macOS** | Apple Silicon (`arm64` `dmg`) | [EasyOps_1.1.3_aarch64.dmg](https://github.com/StarrkF/EasyOps-Releases/releases/download/v1.1.3/EasyOps_1.1.3_aarch64.dmg) |
 
 Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/EasyOps-Releases/releases) sayfasını ziyaret edin.
 
@@ -114,8 +114,8 @@ Tüm sürümler ve sürüm notları için [Releases](https://github.com/StarrkF/
 
 ### Kurulum & Güncelleme Notları (İmzasız Sürümler)
 
-- **Windows:** `EasyOps_1.1.2_x64-setup.exe` dosyasını çalıştırın. SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** seçin. Güncelleme sırasında eski sürüm algılanırsa kurulum sihirbazı önce kaldırmayı sorar (sunucu profilleriniz ve kasa kayıtlarınız korunur).
-- **macOS (Apple Silicon):** `EasyOps_1.1.2_aarch64.dmg` dosyasını açıp **EasyOps** uygulamasını **Applications** klasörüne sürükleyin (güncellemede **Değiştir** seçin). İlk açılışta uyarı çıkarsa Terminal'de çalıştırın:
+- **Windows:** `EasyOps_1.1.3_x64-setup.exe` dosyasını çalıştırın. SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** seçin. Güncelleme sırasında eski sürüm algılanırsa kurulum sihirbazı önce kaldırmayı sorar (sunucu profilleriniz ve kasa kayıtlarınız korunur).
+- **macOS (Apple Silicon):** `EasyOps_1.1.3_aarch64.dmg` dosyasını açıp **EasyOps** uygulamasını **Applications** klasörüne sürükleyin (güncellemede **Değiştir** seçin). İlk açılışta uyarı çıkarsa Terminal'de çalıştırın:
   ```bash
   xattr -cr "/Applications/EasyOps.app"
   ```

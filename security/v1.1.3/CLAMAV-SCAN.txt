@@ -1,0 +1,6 @@
+# ClamAV Scan Summary
+
+- Scanner: ClamAV 1.5.5/28221/Thu Dec 24 06:26:25 2026
+- Files scanned: Windows (.exe), macOS (.dmg)
+- Result: PASSED
+- Detections: 0
